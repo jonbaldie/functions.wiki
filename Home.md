@@ -8,6 +8,8 @@ But it goes counter to many of the principle we learn as junior developers: that
 
 Experience has taught me that the best way to deploy production-ready code is to make your code easy to test. If our code relies too much on global state - i.e. other things being run first - then we are guessing when we deploy it.
 
+Functional programming isn't a silver bullet. But it solves both problems in a joyful way.
+
 ***
 
 ### Problems? Look here
