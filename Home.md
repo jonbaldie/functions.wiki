@@ -1,6 +1,6 @@
 ### Welcome
 
-I created this framework to show that PHP, while most definitely an imperative language, can be used to write code that conforms to a functional programming paradigm - even if it is not a pure implementation.
+I created this framework to show that PHP, while most definitely an imperative language, can be used to write code that conforms to a functional programming paradigm.
 
 In plain English, that means the framework is built upon a foundation of pure functions. That makes it insanely fast to load pages, and easy to test, develop, and maintain new features.
 
