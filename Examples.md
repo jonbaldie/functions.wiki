@@ -2,8 +2,7 @@
 
 [functions.jonbaldie.com](https://functions.jonbaldie.com)
 
-This is a literal as-is deployment of the framework using the `composer create-project` command written in the project's `README.md` file.
-
+This is a literal as-is deployment of the framework using the project's `composer create-project` command.
 ### Elm
 
 WIP 🔨
