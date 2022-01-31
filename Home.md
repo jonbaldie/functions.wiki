@@ -28,4 +28,6 @@ In production, this is how I compile assets without any problems:
 docker run --rm -it -v (pwd):/app node:14 sh -c "cd /app && yarn install && yarn encore production"
 ```
 
-Use the preinstalled `phan/phan` package to perform static analysis on any new code you write in your copy of the framework. It can be annoying when a tool shouts judgemental complaints about your code, but I put it there for a reason! 🙂
+Use the preinstalled `phan/phan` package to perform static analysis on any new code you write in your copy of the framework.
+
+Yes, it can be annoying when a tool shouts judgemental complaints about your code, but I put it there for a reason! 🙂
