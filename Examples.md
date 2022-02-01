@@ -6,4 +6,6 @@ This is a literal as-is deployment of the framework using the project's `compose
 
 ### Elm
 
-WIP 🔨
+[elm.functions.jonbaldie.com](https://elm.functions.jonbaldie.com)
+
+This uses [Elm](https://elm-lang.org) to load a book from Gutenberg.org.
